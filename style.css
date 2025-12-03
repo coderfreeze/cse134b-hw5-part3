@@ -315,7 +315,7 @@ section {
   margin-bottom: 4rem;
 }
 
-#load-local, #load-remote {
+#load-local, #load-remote, #crud {
   padding: 0.8rem 2.5rem;
   font-size: 1.6rem;
   font-weight: 600;
@@ -328,7 +328,7 @@ section {
   box-shadow: 0 0 5px var(--main-color);
 }
 
-#load-local:hover, #load-remote:hover {
+#load-local:hover, #load-remote:hover, #crud:hover {
   background-color: var(--main-color);
   color: black;
   box-shadow: 0 0 20px var(--main-color);
