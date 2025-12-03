@@ -1,0 +1,93 @@
+/* 1. Global Page Styles - Clean & White */
+* {
+    box-sizing: border-box;
+    font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+    background-color: #ffffff; /* Pure white background */
+    color: #333;
+    margin: 0;
+    padding: 60px 20px; /* More breathing room at the top */
+}
+
+/* Header Alignment matching the image */
+h1 {
+    max-width: 600px;
+    margin: 0 auto 30px auto; /* Centers the header with the form */
+    font-weight: 600;
+    font-size: 24px;
+    text-align: left; /* Aligns with the input fields */
+}
+
+/* 2. Form Layout - No Card Style */
+#project-form {
+    max-width: 600px;
+    margin: 0 auto;
+    /* REMOVED: border, box-shadow, background-color */
+}
+
+/* 3. Labels - Bold and Clean */
+label {
+    display: block;
+    margin-top: 24px; /* Generous spacing between sections */
+    margin-bottom: 8px;
+    font-weight: 700; /* Bolder to match the image */
+    font-size: 14px;
+    color: #000;
+}
+
+label:first-of-type {
+    margin-top: 0;
+}
+
+/* 4. Inputs - Minimalist Gray Borders */
+input, textarea {
+    width: 100%;
+    padding: 12px 16px; /* Slightly taller padding */
+    border: 1px solid #e1e1e1; /* Very light gray border like the image */
+    border-radius: 4px; /* Small radius */
+    font-size: 14px;
+    background-color: #f9f9f9; /* Extremely subtle gray fill */
+    transition: 0.2s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #007bff; /* Bright blue highlight */
+    background-color: #fff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* 5. Buttons - Bright Blue Action */
+button {
+    margin-top: 30px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    background-color: #007bff; /* The vivid blue from your image */
+    color: white;
+    transition: background 0.2s;
+    margin-right: 10px;
+}
+
+button:hover {
+    background-color: #0062cc;
+}
+
+/* Optional: Differentiate the Delete button slightly but keep it minimal */
+#delete-local {
+    background-color: #dc3545; /* Minimal Red */
+}
+
+#delete-local:hover {
+    background-color: #c82333;
+}
